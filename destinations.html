@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations | Wanderlust Retreats</title>
+    <meta name="description" content="Explore curated yoga and wellness retreat destinations. Bali, Costa Rica, Santorini - authentic experiences for the slow traveler.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"DM Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        terra: {
+                            50: '#fdf5ef', 100: '#fae8d8', 200: '#f4ceb1', 300: '#ecae80',
+                            400: '#e38b4f', 500: '#C96B3C', 600: '#b5552e', 700: '#964028',
+                            800: '#7a3526', 900: '#652e23',
+                        },
+                        sand: {
+                            50: '#faf9f7', 100: '#f5f3ef', 200: '#e8e4dc', 300: '#d5cfc3',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        ::selection { background: #C96B3C; color: #fff; }
+        .font-display { font-family: 'Playfair Display', serif; }
+        .dest-card:hover .dest-img { transform: scale(1.05); }
+    </style>
+</head>
+
+<body class="bg-sand-50 text-stone-800 font-sans antialiased">
+
+    <!-- NAVIGATION -->
+    <nav class="border-b border-sand-200 px-6 py-4 flex items-center justify-between max-w-6xl mx-auto">
+        <a href="index.html" class="flex items-center gap-2 hover:opacity-80 transition-opacity duration-150">
+            <iconify-icon icon="lucide:sun" width="20" class="text-terra-500"></iconify-icon>
+            <span class="font-display text-lg font-semibold tracking-tight text-stone-900">Wanderlust Retreats</span>
+        </a>
+        <div class="hidden md:flex items-center gap-6">
+            <a href="destinations.html" class="text-sm text-terra-500 font-medium transition-colors duration-150">Destinations</a>
+            <a href="budget-guide.html" class="text-sm text-stone-600 hover:text-terra-500 transition-colors duration-150">Budget Guide</a>
+            <a href="packing-list.html" class="text-sm text-stone-600 hover:text-terra-500 transition-colors duration-150">Packing List</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="relative h-[40vh] min-h-[300px] overflow-hidden">
+        <img src="https://picsum.photos/seed/wanderlust-world-map/1400/600.jpg" alt="World map and travel destinations slow living" class="w-full h-full object-cover" style="filter: grayscale(20%) contrast(1.05);">
+        <div class="absolute inset-0 bg-gradient-to-t from-stone-900/70 via-stone-900/20 to-transparent"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-8 md:p-16 max-w-6xl mx-auto">
+            <span class="inline-block text-[10px] font-semibold uppercase tracking-[0.2em] text-terra-300 mb-3">Curated Escapes</span>
+            <h1 class="font-display text-4xl md:text-5xl font-medium text-white tracking-tight leading-[1.1]">
+                Where Will You<br><em class="font-normal text-sand-200">Slow Down Next?</em>
+            </h1>
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <main class="max-w-3xl mx-auto px-6 py-12">
+
+        <!-- INTRO + SUBSTACK EMBED -->
+        <p class="text-lg leading-relaxed text-stone-700 mb-6 font-display italic">
+            Not all destinations are created equal. These are the places where the noise fades, the air changes, and your nervous system finally exhales.
+        </p>
+
+        <!-- SUBSTACK EMBED -->
+        <div style="max-width:480px; margin:30px auto; border-radius:8px; overflow:hidden; box-shadow:0 4px 12px rgba(0,0,0,0.08);">
+            <iframe src="https://retreatswanderlust.substack.com/embed" width="100%" height="320" style="border:1px solid #EEE; background:white;" frameborder="0" scrolling="no"></iframe>
+        </div>
+
+        <p class="text-base leading-relaxed text-stone-700 mb-8">
+            I've spent years searching for retreats that match a very specific energy: <strong class="font-medium text-stone-900">authentic, affordable, and designed for women who want depth over decor</strong>. No tourist traps. No forced group hugs. Just you, your practice, and the sound of the jungle or the sea.
+        </p>
+
+        <!-- DESTINATION CARDS (Internal Links) -->
+        <div class="space-y-6 mb-12">
+
+            <!-- BALI -->
+            <a href="bali-yoga-retreats-under-1000.html" class="dest-card block group bg-white rounded-lg overflow-hidden border border-sand-200 hover:border-terra-300 transition-all duration-200 hover:shadow-md">
+                <div class="flex flex-col sm:flex-row">
+                    <div class="sm:w-2/5 h-48 sm:h-auto overflow-hidden">
+                        <img src="https://picsum.photos/seed/bali-destination/600/400.jpg" alt="Bali rice terraces morning mist" class="dest-img w-full h-full object-cover transition-transform duration-500">
+                    </div>
+                    <div class="sm:w-3/5 p-6">
+                        <span class="inline-block text-[10px] font-semibold uppercase tracking-[0.15em] text-terra-500 mb-1">Indonesia</span>
+                        <h2 class="font-display text-xl font-medium text-stone-900 group-hover:text-terra-600 transition-colors duration-150 mb-2">Bali Yoga Retreats Under $1,000</h2>
+                        <p class="text-sm text-stone-500 leading-relaxed mb-3">Incense, rice terraces, and 6 AM vinyasa. The island of gods remains the ultimate budget retreat destination.</p>
+                        <span class="inline-flex items-center gap-1 text-xs font-medium text-terra-500">
+                            Explore Bali <iconify-icon icon="lucide:arrow-right" width="12"></iconify-icon>
+                        </span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- COSTA RICA -->
+            <a href="costa-rica-eco-yoga-retreat.html" class="dest-card block group bg-white rounded-lg overflow-hidden border border-sand-200 hover:border-terra-300 transition-all duration-200 hover:shadow-md">
+                <div class="flex flex-col sm:flex-row">
+                    <div class="sm:w-2/5 h-48 sm:h-auto overflow-hidden">
+                        <img src="https://picsum.photos/seed/costarica-destination/600/400.jpg" alt="Costa Rica cloud forest retreat" class="dest-img w-full h-full object-cover transition-transform duration-500">
+                    </div>
+                    <div class="sm:w-3/5 p-6">
+                        <span class="inline-block text-[10px] font-semibold uppercase tracking-[0.15em] text-terra-500 mb-1">Central America</span>
+                        <h2 class="font-display text-xl font-medium text-stone-900 group-hover:text-terra-600 transition-colors duration-150 mb-2">Eco-Yoga Retreats in the Cloud Forest</h2>
+                        <p class="text-sm text-stone-500 leading-relaxed mb-3">Off-grid luxury where howler monkeys are your alarm clock. Waterfall hikes, cacao ceremonies, and zero bars of signal.</p>
+                        <span class="inline-flex items-center gap-1 text-xs font-medium text-terra-500">
+                            Explore Costa Rica <iconify-icon icon="lucide:arrow-right" width="12"></iconify-icon>
+                        </span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- SANTORINI -->
+            <a href="greece-santorini-yoga-retreat.html" class="dest-card block group bg-white rounded-lg overflow-hidden border border-sand-200 hover:border-terra-300 transition-all duration-200 hover:shadow-md">
+                <div class="flex flex-col sm:flex-row">
+                    <div class="sm:w-2/5 h-48 sm:h-auto overflow-hidden">
+                        <img src="https://picsum.photos/seed/santorini-destination/600/400.jpg" alt="Santorini caldera sunset yoga" class="dest-img w-full h-full object-cover transition-transform duration-500">
+                    </div>
+                    <div class="sm:w-3/5 p-6">
+                        <span class="inline-block text-[10px] font-semibold uppercase tracking-[0.15em] text-terra-500 mb-1">Greece</span>
+                        <h2 class="font-display text-xl font-medium text-stone-900 group-hover:text-terra-600 transition-colors duration-150 mb-2">Sunset Yoga & Aegean Slow Living</h2>
+                        <p class="text-sm text-stone-500 leading-relaxed mb-3">Morning flow with caldera views, local wine tastings, and the kind of light that makes you believe in things again.</p>
+                        <span class="inline-flex items-center gap-1 text-xs font-medium text-terra-500">
+                            Explore Santorini <iconify-icon icon="lucide:arrow-right" width="12"></iconify-icon>
+                        </span>
+                    </div>
+                </div>
+            </a>
+
+        </div>
+
+        <!-- AFFILIATE SEARCH SECTION -->
+        <div class="bg-stone-900 rounded-lg p-8 text-center mb-8">
+            <iconify-icon icon="lucide:search" width="24" class="text-terra-400 mb-3"></iconify-icon>
+            <h3 class="font-display text-xl font-medium text-white mb-2">Know Where You Want to Go?</h3>
+            <p class="text-sm text-stone-400 mb-6 max-w-md mx-auto">
+                Search 5,000+ yoga & wellness retreats worldwide. Compare prices, read reviews, and book directly.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+                <a href="https://bookretreats.com/?a=lcskujcppqbyinxuwrrc" target="_blank" rel="nofollow sponsored" class="inline-flex items-center justify-center gap-2 px-6 py-3 bg-terra-500 text-white text-sm font-medium rounded-md hover:bg-terra-600 transition-colors duration-150">
+                    Search BookRetreats
+                    <iconify-icon icon="lucide:external-link" width="13"></iconify-icon>
+                </a>
+                <a href="https://www.tripaneer.com/?aid=11590" target="_blank" rel="nofollow sponsored" class="inline-flex items-center justify-center gap-2 px-6 py-3 bg-transparent border border-stone-600 text-stone-300 text-sm font-medium rounded-md hover:border-stone-400 hover:text-white transition-all duration-150">
+                    Search Tripaneer
+                    <iconify-icon icon="lucide:external-link" width="13"></iconify-icon>
+                </a>
+            </div>
+        </div>
+
+        <!-- INSURANCE SECTION -->
+        <div class="bg-white border border-sand-200 rounded-lg p-7 mb-8">
+            <div class="flex items-center gap-2 mb-4">
+                <iconify-icon icon="lucide:shield-check" width="18" class="text-terra-500"></iconify-icon>
+                <span class="text-[10px] font-semibold uppercase tracking-[0.2em] text-terra-500">Before You Fly</span>
+            </div>
+            <h3 class="font-display text-lg font-medium text-stone-900 mb-3">Don't Skip Travel Insurance</h3>
+            <p class="text-sm leading-relaxed text-stone-600 mb-4">
+                A scoot accident in Canggu cost my friend $3,200 out of pocket. Don't let that be you. I use <strong class="font-medium text-stone-800">SafetyWing</strong> — it covers you globally for less than a latte a day.
+            </p>
+            <a href="https://safetywing.com/?referenceID=24755845" target="_blank" rel="nofollow sponsored" class="inline-flex items-center gap-2 text-sm font-medium text-terra-500 hover:text-terra-600 transition-colors duration-150">
+                Check SafetyWing coverage
+                <iconify-icon icon="lucide:external-link" width="13"></iconify-icon>
+            </a>
+        </div>
+
+        <!-- INTERNAL LINKS -->
+        <h2 class="font-display text-xl font-medium text-stone-900 tracking-tight mb-4">
+            <iconify-icon icon="lucide:bookmark" width="18" class="text-terra-500 mr-1" style="vertical-align: -3px;"></iconify-icon>
+            Plan Your Trip
+        </h2>
+
+        <div class="space-y-3 mb-10">
+            <a href="budget-guide.html" class="block group p-4 bg-white border border-sand-200 rounded-lg hover:border-terra-200 transition-all duration-200">
+                <div class="flex items-start justify-between gap-4">
+                    <div>
+                        <h4 class="text-sm font-medium text-stone-900 group-hover:text-terra-600 transition-colors duration-150 mb-1">The Honest Budget Guide to a One-Week Retreat</h4>
+                        <p class="text-xs text-stone-500">No hidden costs. No wishful math. Just real numbers.</p>
+                    </div>
+                    <iconify-icon icon="lucide:arrow-up-right" width="14" class="text-stone-400 group-hover:text-terra-500 transition-colors duration-150 flex-shrink-0 mt-1"></iconify-icon>
+                </div>
+            </a>
+
+            <a href="packing-list.html" class="block group p-4 bg-white border border-sand-200 rounded-lg hover:border-terra-200 transition-all duration-200">
+                <div class="flex items-start justify-between gap-4">
+                    <div>
+                        <h4 class="text-sm font-medium text-stone-900 group-hover:text-terra-600 transition-colors duration-150 mb-1">The Minimalist Packing List</h4>
+                        <p class="text-xs text-stone-500">Everything you need. Nothing you don't.</p>
+                    </div>
+                    <iconify-icon icon="lucide:arrow-up-right" width="14" class="text-stone-400 group-hover:text-terra-500 transition-colors duration-150 flex-shrink-0 mt-1"></iconify-icon>
+                </div>
+            </a>
+
+            <a href="bali-dry-season-guide.html" class="block group p-4 bg-white border border-sand-200 rounded-lg hover:border-terra-200 transition-all duration-200">
+                <div class="flex items-start justify-between gap-4">
+                    <div>
+                        <h4 class="text-sm font-medium text-stone-900 group-hover:text-terra-600 transition-colors duration-150 mb-1">Bali Dry Season Guide: When to Actually Go</h4>
+                        <p class="text-xs text-stone-500">Because "high season" doesn't always mean the best season.</p>
+                    </div>
+                    <iconify-icon icon="lucide:arrow-up-right" width="14" class="text-stone-400 group-hover:text-terra-500 transition-colors duration-150 flex-shrink-0 mt-1"></iconify-icon>
+                </div>
+            </a>
+        </div>
+
+    </main>
+
+    <!-- FTC DISCLOSURE FOOTER -->
+    <footer class="border-t border-sand-200 px-6 py-8">
+        <div class="max-w-3xl mx-auto">
+            <div class="flex items-center justify-center gap-2 mb-4">
+                <iconify-icon icon="lucide:sun" width="16" class="text-terra-500"></iconify-icon>
+                <span class="font-display text-base font-semibold tracking-tight text-stone-900">Wanderlust Retreats</span>
+            </div>
+            <p class="text-[11px] leading-relaxed text-stone-500 text-center max-w-lg mx-auto mb-4">
+                <strong class="font-semibold text-stone-600">Affiliate Disclosure:</strong> Some links on this page are affiliate links, meaning Wanderlust Retreats may earn a small commission at no extra cost to you if you click through and make a purchase. We only recommend services we genuinely believe in. 💛
+            </p>
+            <p class="text-[10px] text-stone-400 text-center">
+                © 2024 Wanderlust Retreats · voyageretreat.lovestoblog.com
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
